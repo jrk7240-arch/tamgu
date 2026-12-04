@@ -124,3 +124,6 @@ body.rep{display:block;background:#fafafa;color:#222;font-size:16px;height:auto}
 .day{margin:18px 0 6px;font-weight:700;color:#555}
 .item{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:10px 14px;margin:6px 0}
 .path{font-size:14px;color:#555;margin-top:4px}
+/* 앱으로 설치 단추 (2026-12-04) */
+#inst{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:0 0 16px;border:0;border-radius:var(--r);background:var(--main);color:var(--on);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+body.son #inst{background:var(--acc);color:#fff}

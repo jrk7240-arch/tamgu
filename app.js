@@ -149,7 +149,7 @@ function home(){
  for(const t of Object.keys(IDEAS)){const b=btn(t,()=>ideas(curTopic===t?null:t));b.dataset.t=t;ch.appendChild(b)}
  h.appendChild(ch);const qs=el("div","qs");qs.id="qs";h.appendChild(qs);
  h.appendChild(btn(T.shuf,()=>ideas(curTopic),"shuf"));
- put(h);box.scrollTop=0;ideas(null);side();
+ put(h);box.scrollTop=0;ideas(null);side();instBtn();
 }
 function ideas(topic){
  curTopic=topic;
@@ -284,6 +284,18 @@ $("mic").onclick=()=>{
  try{rec.start()}catch(e){end()}
 };
 if(!SR)$("mic").hidden=true;
+
+/* ---------- 앱으로 설치 (2026-12-04): 크롬이 설치 신호를 주면 첫 화면 맨 위에 단추 ---------- */
+let bip=null;
+const STANDALONE=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+function instBtn(){
+ const h=$("home");if(!h||!bip||STANDALONE||$("inst"))return;
+ const b=btn(SON?"📲 앱으로 설치하기":"📲 꽃밭을 앱으로 설치하기",()=>{const e=bip;if(!e)return;bip=null;e.prompt();
+  e.userChoice.then(r=>{if(r.outcome==="accepted"){b.remove();toast(SON?"설치됐어! 홈 화면의 의준 AI 아이콘으로 열어 봐":"설치됐어! 홈 화면에서 꽃밭을 눌러 봐")}})},"inst");
+ b.id="inst";h.prepend(b);
+}
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();bip=e;instBtn()});
+addEventListener("appinstalled",()=>{bip=null;const b=$("inst");if(b)b.remove()});
 
 /* ---------- 시작 ---------- */
 home();
