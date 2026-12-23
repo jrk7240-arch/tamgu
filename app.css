@@ -136,6 +136,14 @@ html.dark body.son{--bg:#111316;--ink:#ECEEF1;--sub:#A0A6B0;--line:#30353C;--sof
  .son #log>.turn{padding:6px 0}.son .to{margin-top:4px}
  .son #nx{gap:16px;margin-bottom:8px}.son #nx button{min-height:84px;font-size:17px;padding-top:6px}
 }
+/* 폰을 가로로 든 낮은 화면(412): 질문 셋과 '다른 질문 보기'가 입력 칸 위에 다 보이게 */
+@media (max-height:450px) and (min-width:700px){
+ .son header{padding-top:0}.son header button{height:44px}
+ .home .bt{padding-bottom:4px}
+ .tp button{min-height:40px}
+ .qs{padding-top:2px}.qs button,.qs .re{min-height:40px}
+ .home .cr{margin-top:2px;white-space:nowrap;font-size:11px;letter-spacing:-.03em}
+}
 @media (max-width:699px){
  .son #app.home{grid-template-columns:minmax(0,1fr);grid-template-rows:56px minmax(0,1fr) auto}
  .son header{padding:4px 8px 0 18px;grid-row:1}
