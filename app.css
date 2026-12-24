@@ -129,6 +129,7 @@ html.dark body.son{--bg:#111316;--ink:#ECEEF1;--sub:#A0A6B0;--line:#30353C;--sof
 .one .rs button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:72px;border-bottom:1px solid var(--line);text-align:left;font-size:23px;font-weight:700;line-height:1.3}.one .rs svg{width:20px;color:var(--sub)}
 .one .me{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:baseline;padding-bottom:16px;border-bottom:2px solid var(--ink)}.one .me p:last-child{font-size:23px;font-weight:700;line-height:1.35}
 .one .say{margin-top:14px;font-size:20px;font-weight:700}
+.one .lis{min-height:48px;margin:-12px 0 -12px 10px;padding:0 10px;font:inherit;font-weight:700;color:var(--acc)}
 .one .sn{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;padding:8px 0}
 .one .sn button{min-height:56px;padding:11px 0;text-align:left;font-size:27px;line-height:1.5}
 .one .sn button span,.one .hl{padding:.1em .2em;margin-left:-.2em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
