@@ -328,6 +328,8 @@ html:has(.yuju){font-size:min(calc(100vw/133.3),calc(100vh/68));-webkit-text-siz
 .kinds [aria-pressed=true]{outline:.4rem solid var(--acc)}
 .kinds img{height:max(48px,10rem)}
 .yuju .pan>.pk{width:100%;height:max(56px,7rem);font-size:max(20px,2.7rem)}
+
+@media (max-height:450px) and (min-width:700px){.yuju #app:not(.more) #log>.turn>.q{min-height:calc(48px - .6rem)}}
 @media (orientation:portrait) and (max-width:699px){
  html:has(.yuju){font-size:calc(100vw/43)}
  .yuju #app.home{display:flex;flex-direction:column;overflow-y:auto;background:linear-gradient(#DCE7EA 0,#F7E8D2 30%,#CFDCA4 46%,#C3D394 100%);padding:7.4rem 1.8rem 1rem}
