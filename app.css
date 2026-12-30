@@ -145,6 +145,8 @@ html.dark body.son{--bg:#111316;--ink:#ECEEF1;--sub:#A0A6B0;--line:#30353C;--sof
 .one .was{margin-top:30px;padding-top:26px;border-top:2px solid var(--ink)}.one .was p:last-child{margin-top:6px;font-size:29px;font-weight:600;line-height:1.4;color:var(--sub)}
 .one .got{margin:34px 0 20px}.one .got .big{margin-top:10px;font-size:40px;font-weight:800;line-height:1.42;letter-spacing:-.015em}.one .got:has(.ln+.ln) .big{font-size:29px;line-height:1.5}
 .one .big .hl{background:var(--new);color:#14171C}.one .big .ln{display:block}.one .big .ln+.ln{margin-top:.4em}.one .ok .big .hl{background:var(--same)}
+.one .nx2>.pen{justify-self:start;padding:0 20px}
+.one .chk .big{font-size:27px;font-weight:600;line-height:1.6}.one .chk .big p+p{margin-top:10px}
 .one .got small{display:block;margin-top:14px;font-size:22px;line-height:1.5}
 .one .nx2{margin-top:auto;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end}
 .one .more{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-top:4px solid var(--ink);padding:10px 0 6px;text-align:left;font-size:23px;font-weight:700;line-height:1.35}.one .more small{display:block;font-size:16px;font-weight:600;color:var(--acc)}
@@ -180,6 +182,7 @@ html.dark body.son{--bg:#111316;--ink:#ECEEF1;--sub:#A0A6B0;--line:#30353C;--sof
  .one .sn{padding:2px 0}.one .sn button{min-height:48px;padding:5px 0;font-size:20px;line-height:1.45}
  .one .fix{font-size:20px;padding:8px 14px}.one .fix small{font-size:17px}
  .one .ft{min-height:50px}.one .pen,.son .pri{min-height:50px;font-size:17px}.one .pen{padding:0 14px 0 10px}.one .tip{font-size:18px}
+ .one .chk .big{font-size:21px;line-height:1.5}
  .one.s3 .pb{padding-top:12px}.one.s3 h2{font-size:25px}.one .was{margin-top:10px;padding-top:10px}.one .was p:last-child{font-size:20px;margin-top:2px}
  .one .got{margin:14px 0 10px}.one .got .big{font-size:26px;margin-top:4px}.one .got:has(.ln+.ln) .big{font-size:21px}.one .got small{font-size:17px;margin-top:6px}.one .more{font-size:19px}
 }
@@ -227,6 +230,7 @@ html.dark body.son{--bg:#111316;--ink:#ECEEF1;--sub:#A0A6B0;--line:#30353C;--sof
  .one .me{grid-template-columns:1fr;gap:2px;padding-bottom:10px}.one .me p:last-child{font-size:18px}.one .say{font-size:18px;margin-top:10px}
  .one .sn{flex:none;padding:6px 0 14px}.one .sn button{font-size:19px;min-height:48px;padding:7px 0}.one .fix{font-size:19px;padding:12px 14px}.one .fix small{font-size:17px}
  .one .ft{flex-wrap:wrap;margin-top:auto}.one .pen{flex:1;min-height:52px;padding:0 10px;gap:8px;font-size:16px;white-space:nowrap}.one .pen i{width:22px;height:22px}.one .ft .pri{width:100%;margin:0}.one .tip{font-size:18px}
+ .one .chk .big{font-size:20px;line-height:1.55}
  .one.s3 .pb{padding-top:16px}.one .was{margin-top:12px;padding-top:12px}.one .was p:last-child{font-size:19px}.one .got{margin:18px 0}.one .got .big,.one .got:has(.ln+.ln) .big{font-size:23px}.one .got small{font-size:17px}
  .one .nx2{grid-template-columns:1fr;gap:12px}.one .more{font-size:19px}
  .son #sheet{align-items:flex-end}
